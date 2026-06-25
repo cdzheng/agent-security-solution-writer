@@ -1,0 +1,6 @@
+interface:
+  display_name: "智能体安全方案写作"
+  short_description: "编写、校验并审阅智能体安全产品解决方案"
+  default_prompt: "加载 agent-security-solution-writer 技能包，编写并评审一份智能体安全产品解决方案。"
+metadata:
+  copyright: "zhengcandan"
